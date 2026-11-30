@@ -119,10 +119,10 @@ the deal to Closed Lost with a reason.
   Avg Sold `numeric_mm9cmr0q`, Avg Cost per Removal `numeric_mm9cb1ch` (BLENDED delivery cost:
   partner removals at avg partner price, in-house at $0), Avg Success `numeric_mm9c3r8r`, Service
   Bucket `color_mm9c7d4r`, Stage `color_mm9cq1p7`, HubSpot Service map `dropdown_mm9cn22e`.
-- **TODO / pending:** the delivery tables on this tab still use the Feb 02/25/2026 Current Services
-  sheet; the live board shows different blended costs (e.g. Yelp ~$86 blended vs the $1,250 partner
-  price — so Yelp is not the flat loss the old sheet implied). A board-based refresh of the delivery
-  half is still pending.
+- The delivery tables on this tab are now sourced from the **live board** (avg sold − blended Avg
+  Cost per Removal = profit/removal), not the old Feb sheet. Yelp is NOT a flat loss (~$86 blended
+  cost, mostly in-house, +$864/removal). Re-pull per-service price/cost from board `18441233854`
+  on each refresh; delivery cost = `numeric_mm9cb1ch` (blended), sold = `numeric_mm9cmr0q`.
 
 ## Paid Ads (Google Ads)
 - There is a SEPARATE "Google Ads Tracker" artifact (owned by Tatijana, shared with org):
