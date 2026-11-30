@@ -104,6 +104,26 @@ the deal to Closed Lost with a reason.
   Never show a bare "revenue" number without saying which. Most dashboard headlines are
   Deal Amount; Realized Amount always lags and must be labelled as such.
 
+## Service Economics / CAC by service (tab id `tab-margins`, nav label "Service Economics")
+- Deals carry a structured service field: **`service`** (granular, 30+ values e.g. "Google Review
+  Removal", "Reddit De-indexing") and **`core_service`** (4 buckets: Review Removal / Content Removal
+  & Link De-Indexing / Search Result Enhancement & Protection / Review Management). BOTH are
+  MULTI-SELECT, so grouped counts can exceed the deduped deal total — use the true total for the
+  "All" row, and treat per-service CAC as "cost to acquire a customer who bought this service" (overlap OK).
+- **CAC by service** = each service's acquisition channel mix weighted by channel CAC
+  (Inbound ~$0 · Outreach ~$233 · Paid ~$1,257). Channel = Paid (`CONTACT.hs_analytics_source =
+  'PAID_SEARCH'`), Outreach (`pipeline = '91135766'`), Inbound (= total − outreach − paid). Same
+  Jul–Nov rolling window as the Acquisition tab. Acquisition runs ~1% of deal value on every service.
+- **Service Catalog & Pricing** board (monday `18441233854`, Leadership workspace) is the live source
+  of truth for per-service pricing/cost: List `numeric_mm9cgc4m`, Sales Floor `numeric_mm9crx1m`,
+  Avg Sold `numeric_mm9cmr0q`, Avg Cost per Removal `numeric_mm9cb1ch` (BLENDED delivery cost:
+  partner removals at avg partner price, in-house at $0), Avg Success `numeric_mm9c3r8r`, Service
+  Bucket `color_mm9c7d4r`, Stage `color_mm9cq1p7`, HubSpot Service map `dropdown_mm9cn22e`.
+- **TODO / pending:** the delivery tables on this tab still use the Feb 02/25/2026 Current Services
+  sheet; the live board shows different blended costs (e.g. Yelp ~$86 blended vs the $1,250 partner
+  price — so Yelp is not the flat loss the old sheet implied). A board-based refresh of the delivery
+  half is still pending.
+
 ## Paid Ads (Google Ads)
 - There is a SEPARATE "Google Ads Tracker" artifact (owned by Tatijana, shared with org):
   `https://claude.ai/artifact/8WTwkKMjQESrxVGYmPqCfi`. It owns ALL ad detail — campaigns,
