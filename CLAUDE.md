@@ -139,10 +139,11 @@ the deal to Closed Lost with a reason.
   option "Facebook Ad - Calendly" (`outreach_lead_source`) is EMPTY/unused — don't use it.
   Ad-sourced closed-won: `DEAL WHERE CONTACT.hs_analytics_source = 'PAID_SEARCH' AND
   hs_is_closed_won = true`, by `closedate`.
-- 2026 card figures: **$14,336 spent -> $116,960 signed (contract value), 10 deals = 8.2x**.
-  Lifetime 2021-2026: $86,526 spent -> $507,576 signed (8.5x). "Signed" = contract value by
-  close date (THIS YEAR = 2026 closedate); cash actually collected lags (~$19,070 on 2026 ad
-  deals via the `realized_value_via_monday` property, filled on only 5 of 10).
+- 2026 card figures (from the Ads Tracker, pulled 23 Nov 2026): **$14,992 spent -> $133,047
+  signed (contract value), 12 deals = 8.9x**. Lifetime 2021-2026: $87,183 spent -> $523,663
+  signed (8.7x). "Signed" = contract value by close date (THIS YEAR = 2026 closedate); cash
+  actually collected lags (~$23,767 on 2026 ad deals via `realized_value_via_monday`, filled
+  on 7 of 12). Sync the Overview Ads card to the Tracker on each refresh (read the artifact).
 
 ## Git
 - Container is ephemeral; re-clone with
