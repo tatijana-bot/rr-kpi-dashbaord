@@ -145,6 +145,21 @@ the deal to Closed Lost with a reason.
   actually collected lags (~$23,767 on 2026 ad deals via `realized_value_via_monday`, filled
   on 7 of 12). Sync the Overview Ads card to the Tracker on each refresh (read the artifact).
 
+## Scheduled refreshes (live on the account, not in git)
+Two scheduled tasks keep the board current; they are stored server-side (not repo files):
+- **Monthly full rebuild** (`trig_01XQS5sLHyLYvMpARTQ2k9AY`, cron `37 18 1 * *`, fires into the
+  KPI session): on the 1st, finalize/create the just-closed month's tab and refresh everything —
+  Overview, MoM chart, Acquisition/CAC, Service Economics, YTD calls. The heavy monthly job.
+- **Daily live-metrics refresh** (`trig_013yDBDNGW9gkw2kt8ve1x4y`, cron
+  `CRON_TZ=Europe/Zagreb 41 6 * * *`, fires into the KPI session, runs right after the 6am
+  realized-value sync): LIGHT refresh of ONLY the fast-moving tabs — **Collections/AR**,
+  **Pipeline**, and the **Overview snapshot date**. It must NOT rebuild the frozen month/quarter/
+  rep tabs or the heavier Service Delivery / Recurring / Acquisition / Service Economics tabs —
+  those belong to the monthly job.
+- **`.claude/settings.json`** (committed) allow-lists the monday read tools
+  (`get_board_info`, `get_board_items_page`, `get_column_type_info`) so the daily run's invoice
+  pull doesn't stall on a permission prompt. Keep it; it travels with every clone.
+
 ## Git
 - Container is ephemeral; re-clone with
   `git clone https://github.com/tatijana-bot/rr-kpi-dashbaord.git`.
