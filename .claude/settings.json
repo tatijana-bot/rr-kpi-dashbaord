@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__monday_com__get_board_info",
+      "mcp__monday_com__get_board_items_page",
+      "mcp__monday_com__get_column_type_info"
+    ]
+  }
+}
