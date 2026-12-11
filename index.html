@@ -171,6 +171,7 @@
             <option value="pipeline">Pipeline &amp; Forecast</option>
             <option value="margins">Service Economics</option>
             <option value="acquisition">Acquisition / CAC</option>
+            <option value="capacity">AM Capacity &amp; Hiring</option>
         </select>
     </div>
 
@@ -236,6 +237,12 @@
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;"><div style="font-size:12px; font-weight:700; color:#a78bfa; text-transform:uppercase; letter-spacing:0.5px;">Acquisition &middot; CAC</div><div style="font-size:12px; color:#52525b;">Channels &rarr;</div></div>
                 <div style="font-size:36px; font-weight:800; color:#fff; letter-spacing:-1px;">~$69<span style="font-size:18px; color:#71717a;"> blended CAC</span></div>
                 <div style="font-size:13px; color:#a1a1aa; margin-top:6px;">Inbound ~$0 &middot; Outreach $233 &middot; Ads $1,257 &middot; Jul&ndash;Nov</div>
+            </div>
+
+            <div class="ov-card" onclick="switchTab('capacity')">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;"><div style="font-size:12px; font-weight:700; color:#2dd4bf; text-transform:uppercase; letter-spacing:0.5px;">AM Capacity</div><div style="font-size:12px; color:#52525b;">Capacity &rarr;</div></div>
+                <div style="font-size:36px; font-weight:800; color:#fff; letter-spacing:-1px;">81%<span style="font-size:18px; color:#71717a;"> team load</span></div>
+                <div style="font-size:13px; color:#a1a1aa; margin-top:6px;">234 clients &middot; 5 AMs &middot; hire-by window late Jan&ndash;Feb</div>
             </div>
 
         </div>
@@ -7622,6 +7629,111 @@
         </div>
     </div>
 
+    <!-- ============================ AM CAPACITY & HIRING ============================ -->
+    <div class="tab-content" id="tab-capacity">
+
+        <div class="header">
+            <div>
+                <h1>AM Capacity &amp; Hiring</h1>
+                <div class="subtitle">Reputation Resolutions &mdash; Account Manager load, headroom &amp; hire-by forecast</div>
+            </div>
+            <div class="date-badge">Load snapshot &middot; 2026-12-11</div>
+        </div>
+
+        <div class="kpi-row">
+            <div class="kpi-card">
+                <div class="kpi-label">Active Clients</div>
+                <div class="kpi-value">234</div>
+                <div class="kpi-detail">across 5 AMs &middot; removal-side (open reviews)</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Team Utilization</div>
+                <div class="kpi-value">81%</div>
+                <div class="kpi-detail">load vs availability-weighted capacity</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Usable Headroom</div>
+                <div class="kpi-value">~51</div>
+                <div class="kpi-detail">more clients &middot; 428 load-equiv &middot; Rose &amp; Theresa</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">At / Near Capacity</div>
+                <div class="kpi-value">2 of 5</div>
+                <div class="kpi-detail">Narcisa maxed &middot; Alison effectively full</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Hire-By Window</div>
+                <div class="kpi-value" style="font-size:24px;">Late Jan&ndash;Feb</div>
+                <div class="kpi-detail">interview in January &middot; 3-month ramp</div>
+            </div>
+        </div>
+
+        <!-- Per-AM load table -->
+        <div class="card">
+            <div class="card-title"><span class="dot" style="background:#6366f1;"></span>Load by Account Manager (hours-weighted)</div>
+            <table style="width:100%; border-collapse:collapse; font-size:13px; margin-top:8px;">
+                <thead>
+                    <tr style="text-align:left; color:#71717a; font-size:11px; text-transform:uppercase; letter-spacing:0.5px;">
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08);">Account Manager</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Hrs/wk</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Clients</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Load</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Load / hr</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Headroom</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Capacity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td style="padding:10px 8px; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">Theresa Gantan</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">35</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">44</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">429</td><td style="padding:10px 8px; text-align:center; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">12.2</td><td style="padding:10px 8px; text-align:right; color:#34d399; font-weight:700; border-bottom:1px solid rgba(255,255,255,0.04);">+184</td><td style="padding:10px 8px; text-align:right; color:#34d399; border-bottom:1px solid rgba(255,255,255,0.04);">Has room</td></tr>
+                    <tr><td style="padding:10px 8px; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">Rose Candelaria</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">40</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">47</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">520</td><td style="padding:10px 8px; text-align:center; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">13.0</td><td style="padding:10px 8px; text-align:right; color:#34d399; font-weight:700; border-bottom:1px solid rgba(255,255,255,0.04);">+180</td><td style="padding:10px 8px; text-align:right; color:#34d399; border-bottom:1px solid rgba(255,255,255,0.04);">Has room</td></tr>
+                    <tr><td style="padding:10px 8px; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">Dina Lisica</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">18</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">32</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">251</td><td style="padding:10px 8px; text-align:center; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">14.0</td><td style="padding:10px 8px; text-align:right; color:#34d399; font-weight:700; border-bottom:1px solid rgba(255,255,255,0.04);">+64</td><td style="padding:10px 8px; text-align:right; color:#34d399; border-bottom:1px solid rgba(255,255,255,0.04);">Has room</td></tr>
+                    <tr><td style="padding:10px 8px; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">Alison Lamazza</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">30</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">82</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa; border-bottom:1px solid rgba(255,255,255,0.04);">532</td><td style="padding:10px 8px; text-align:center; color:#e4e4e7; border-bottom:1px solid rgba(255,255,255,0.04);">17.7</td><td style="padding:10px 8px; text-align:right; color:#fbbf24; font-weight:700; border-bottom:1px solid rgba(255,255,255,0.04);">~0</td><td style="padding:10px 8px; text-align:right; color:#fbbf24; border-bottom:1px solid rgba(255,255,255,0.04);">Near full</td></tr>
+                    <tr><td style="padding:10px 8px; color:#e4e4e7;">Narcisa Ivu&scaron;a</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa;">15</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa;">29</td><td style="padding:10px 8px; text-align:center; color:#a1a1aa;">235</td><td style="padding:10px 8px; text-align:center; color:#e4e4e7;">15.6</td><td style="padding:10px 8px; text-align:right; color:#f43f5e; font-weight:700;">0</td><td style="padding:10px 8px; text-align:right; color:#f43f5e;">At capacity</td></tr>
+                    <tr><td style="padding:12px 8px; color:#fff; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">Team</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">138</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">234</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">1,966</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">14.3</td><td style="padding:12px 8px; text-align:right; color:#34d399; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">+428</td><td style="padding:12px 8px; text-align:right; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">81% used</td></tr>
+                </tbody>
+            </table>
+            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:11px; color:#71717a;">Capacity ceiling = each AM&rsquo;s weekly hours &times; a target of ~17.5 load-equiv/hour (the &ldquo;full&rdquo; line inferred from the AM check-ins; pending confirmation from the assignment automation). Headroom is zeroed for AMs at/near their limit. <strong style="color:#a1a1aa;">Load/hr is the fair comparison</strong> &mdash; Alison carries 82 clients but is near full on 30 efficient hrs; Narcisa is maxed at just 29 clients on 15 hrs/wk. Usable headroom (~428 load-equiv &asymp; 51 clients) sits almost entirely with Theresa &amp; Rose &mdash; and only for platforms they&rsquo;re trained on. Source: AM Service Eligibility board (nightly).</div>
+        </div>
+
+        <!-- Signings forecast -->
+        <div class="card">
+            <div class="card-title"><span class="dot" style="background:#818cf8;"></span>Removal Signings &mdash; Actual &amp; Forecast (deals/month)</div>
+            <div style="display:flex; align-items:flex-end; gap:12px; height:200px; border-bottom:2px solid rgba(255,255,255,0.1); padding:0 4px;">
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="August 2026: 40 removal-side signings (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">40</div><div style="width:60%; height:80px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="September 2026: 50 (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">50</div><div style="width:60%; height:100px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="October 2026: 54 (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">54</div><div style="width:60%; height:108px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="November 2026: 62 (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">62</div><div style="width:60%; height:124px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="December 2026: ~66 (forecast)"><div style="font-size:12px;font-weight:700;color:#a5b4fc;margin-bottom:6px;">~66</div><div style="width:60%; height:132px; background:linear-gradient(180deg,#c7d2fe,#a5b4fc); border-radius:6px 6px 0 0; border:1px dashed #818cf8;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="January 2027: ~73 (forecast)"><div style="font-size:12px;font-weight:700;color:#a5b4fc;margin-bottom:6px;">~73</div><div style="width:60%; height:146px; background:linear-gradient(180deg,#c7d2fe,#a5b4fc); border-radius:6px 6px 0 0; border:1px dashed #818cf8;"></div></div>
+                <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="February 2027: ~80 (forecast)"><div style="font-size:12px;font-weight:700;color:#a5b4fc;margin-bottom:6px;">~80</div><div style="width:60%; height:160px; background:linear-gradient(180deg,#c7d2fe,#a5b4fc); border-radius:6px 6px 0 0; border:1px dashed #818cf8;"></div></div>
+            </div>
+            <div style="display:flex; gap:12px; margin-top:10px; padding:0 4px;">
+                <div style="flex:1; text-align:center; font-size:11px; color:#a1a1aa;">Aug<br><span style="color:#52525b;">actual</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a1a1aa;">Sep<br><span style="color:#52525b;">actual</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a1a1aa;">Oct<br><span style="color:#52525b;">actual</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a1a1aa;">Nov<br><span style="color:#52525b;">actual</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a5b4fc;">Dec<br><span style="color:#52525b;">fcst</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a5b4fc;">Jan<br><span style="color:#52525b;">fcst</span></div>
+                <div style="flex:1; text-align:center; font-size:11px; color:#a5b4fc;">Feb<br><span style="color:#52525b;">fcst</span></div>
+            </div>
+            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:11px; color:#71717a;">Removal-side signings (Review Removal + Content Removal) off a summer trough, trending ~+7/month. Forecast continues the Aug&ndash;Nov recovery trend, holiday-adjusted. Jan runs ~20% heavier than today, Feb ~30%. This is the inflow that fills AM plates; at ~8.4 load-equiv per new client it consumes the ~428 headroom over roughly 6&ndash;9 weeks. Source: HubSpot closed-won by close date.</div>
+        </div>
+
+        <!-- Action -->
+        <div class="card">
+            <div class="card-title"><span class="dot" style="background:#10b981;"></span>What this means</div>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:10px;">
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#10b981;">+</span><strong style="color:#e4e4e7;">Capacity to assign today &mdash; yes, but thin and lopsided.</strong> ~51 clients of headroom, almost all with Theresa &amp; Rose. Alison is near full and Narcisa is maxed, so route new agreements to Theresa/Rose first &mdash; and only where their Services Trained match the platform.</li>
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#818cf8;">&rarr;</span><strong style="color:#e4e4e7;">Hire-by: interview in January.</strong> The signings forecast and Maria&rsquo;s capacity analysis independently land on <strong style="color:#e4e4e7;">mid-January to early February</strong> for saturation. With a ~3-month hire-to-ready ramp, the decision clock is already running.</li>
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#fbbf24;">!</span><strong style="color:#e4e4e7;">Two things sharpen this to a hard date.</strong> The &ldquo;full&rdquo; threshold (~17.5 load/hr here) is a working assumption pending the assignment automation&rsquo;s real cutoff; and AM load is now snapshotted daily, so within a few weeks the net load-growth rate is measured, not forecast.</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            Load by AM from monday &ldquo;AM Service Eligibility&rdquo; board (18431331574 &middot; refreshed nightly) &middot; signings from HubSpot closed-won (removal core services) &middot; capacity ceiling assumption ~17.5 load-equiv/hr (pending automation confirm) &middot; daily load history in am-load-history.csv &middot; snapshot 2026-12-11
+        </div>
+    </div>
+
     <!-- ============================ SALES REPS (one tab per rep) ============================ -->
     <!-- rep tab: Maxwell -->
     <div class="tab-content" id="tab-rep-maxwell">
@@ -8213,7 +8325,7 @@ function switchTab(id) {
     if (reps.indexOf(id) >= 0) { if (rsel) { rsel.value = id; rsel.classList.add('active'); } }
     else { if (rsel) { rsel.selectedIndex = 0; rsel.classList.remove('active'); } }
     var vsel = document.getElementById('view-select');
-    var views = ['funnel','delivery','recurring','retention','collections','pipeline','margins','acquisition'];
+    var views = ['funnel','delivery','recurring','retention','collections','pipeline','margins','acquisition','capacity'];
     if (views.indexOf(id) >= 0) { if (vsel) { vsel.value = id; vsel.classList.add('active'); } }
     else { if (vsel) { vsel.selectedIndex = 0; vsel.classList.remove('active'); } }
     window.scrollTo({ top: 0, behavior: 'smooth' });

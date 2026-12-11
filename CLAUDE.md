@@ -145,6 +145,34 @@ the deal to Closed Lost with a reason.
   actually collected lags (~$23,767 on 2026 ad deals via `realized_value_via_monday`, filled
   on 7 of 12). Sync the Overview Ads card to the Tracker on each refresh (read the artifact).
 
+## AM Capacity & Hiring (tab id `tab-capacity`, nav "AM Capacity & Hiring")
+Answers "is there capacity to assign?" and "if/when do we hire an AM?" — built for the
+leadership capacity/hiring question (Maria + Hector action item, 12/7 call).
+- **Source board: monday `18431331574` "🧭 AM Service Eligibility"** (Review Removal Pipeline
+  workspace, Maria owns, one row per AM, refreshed **nightly**). Key columns: Account Manager
+  `multiple_person_mm7853yv`, 📈 Active clients `numeric_mm78kynw` (distinct clients w/ ≥1 open
+  review — removal-side), 📈 Open reviews `numeric_mm78de3p`, ⚖️ Load score `numeric_mm78267y`
+  (weighted review-equivalents, 1.0 = one std Google removal; THE load figure), ⏱️ Weekly hours
+  `numeric_mm8rs21x` (blank = 40), 🙋 Capacity check-in `color_mm8y3g13` (Has room / Manageable /
+  At capacity / Overloaded — self-reported), ⏸️ Paused `boolean_mm78nw0s`, 🎯 Services Trained
+  `dropdown_mm78hd2q`.
+- **Capacity model (hours-weighted — this is the point):** each AM's ceiling = weekly hours ×
+  target load-per-hour. **Headroom = ceiling − load score; zeroed for AMs who self-report At
+  capacity/Overloaded or are Paused.** Compare AMs on **load ÷ hour**, never raw client counts
+  (Alison carries 82 clients but is near full on 30 hrs; Narcisa is maxed at 29 on 15 hrs).
+  Team headroom = Σ usable headroom → runway before the next hire.
+- **Ceiling is a WORKING ASSUMPTION (~17.5 load/hr)** inferred from the check-ins (Narcisa "At
+  capacity" at 15.6, Alison still "Manageable" at 17.7). The real cutoff lives in the assignment
+  automation (Agreement Builder / AM Load Counter) — confirm it and replace 17.5. ~8.4 load-equiv
+  per active client (1,966 ÷ 234) converts headroom↔clients.
+- **Signings forecast** = HubSpot removal-side closed-won (`core_service` = Review Removal Service
+  OR Content Removal & Link De-Indexing Service), by `closedate` month. Fit the post-summer-trough
+  recovery trend (Aug→Nov 2026: 40/50/54/62, ~+7/mo). This is the inflow that fills plates.
+- **`am-load-history.csv`** (committed): the daily job appends one row per AM each morning
+  (snapshot_date, am, weekly_hours, active_clients, open_reviews, load_score, capacity_status).
+  Once a few weeks accrue, measure the **net** load-growth rate from this file instead of
+  forecasting it — that turns the hire-by window into a hard date.
+
 ## Scheduled refreshes (live on the account, not in git)
 Two scheduled tasks keep the board current; they are stored server-side (not repo files):
 - **Monthly full rebuild** (`trig_01XQS5sLHyLYvMpARTQ2k9AY`, cron `37 18 1 * *`, fires into the
@@ -153,9 +181,11 @@ Two scheduled tasks keep the board current; they are stored server-side (not rep
 - **Daily live-metrics refresh** (`trig_013yDBDNGW9gkw2kt8ve1x4y`, cron
   `CRON_TZ=Europe/Zagreb 41 6 * * *`, fires into the KPI session, runs right after the 6am
   realized-value sync): LIGHT refresh of ONLY the fast-moving tabs — **Collections/AR**,
-  **Pipeline**, and the **Overview snapshot date**. It must NOT rebuild the frozen month/quarter/
-  rep tabs or the heavier Service Delivery / Recurring / Acquisition / Service Economics tabs —
-  those belong to the monthly job.
+  **Pipeline**, the **Overview snapshot date**, and **AM Capacity** (pull board `18431331574`,
+  append today's per-AM load to `am-load-history.csv`, refresh the per-AM load table + team
+  headroom + Overview AM Capacity card; the signings forecast is monthly, not daily). It must
+  NOT rebuild the frozen month/quarter/rep tabs or the heavier Service Delivery / Recurring /
+  Acquisition / Service Economics tabs — those belong to the monthly job.
 - **`.claude/settings.json`** (committed) allow-lists the monday read tools
   (`get_board_info`, `get_board_items_page`, `get_column_type_info`) so the daily run's invoice
   pull doesn't stall on a permission prompt. Keep it; it travels with every clone.
