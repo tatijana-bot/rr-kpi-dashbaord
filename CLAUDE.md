@@ -172,6 +172,20 @@ leadership capacity/hiring question (Maria + Hector action item, 12/7 call).
   (snapshot_date, am, weekly_hours, active_clients, open_reviews, load_score, capacity_status).
   Once a few weeks accrue, measure the **net** load-growth rate from this file instead of
   forecasting it — that turns the hire-by window into a hard date.
+- **Coverage Check (card on the tab) — capacity depends on SERVICE.** AMs are trained on
+  different platforms (board 18431331574 col `dropdown_mm78hd2q` "Services Trained"), so the flat
+  room number overstates real room. Current training: **Rose** = Google/Glassdoor/Indeed/Yelp/
+  Trustpilot only; **Theresa** adds legal-court + Healthgrades/RateMD/YouTube/Review Mgmt; **Dina**
+  adds News Article/Quora; **Reddit, Facebook, Instagram, TikTok, X, Threads, Autocomplete,
+  Mugshot, Image** are trained ONLY on **Alison** (near full) and **Narcisa** (at capacity). The
+  constrained bucket = HubSpot closed-won where `service LIKE` any of %Reddit% %Facebook%
+  %Instagram% %TikTok% %Twitter% %Threads% %Autocomplete% %Mugshot% %Image% &mdash; running
+  **~6&ndash;7 deals/month and rising** (Jul 3, Aug 5, Sep 6, Oct 8, Nov 6), and they can ONLY go
+  to the two full AMs. That &mdash; not overall capacity &mdash; is the real hire/cross-train
+  trigger (recommended fix: cross-train Theresa or Rose on Reddit + social). The Coverage Check
+  table (mainstream ~50/mo green &middot; news-legal ~6 green &middot; Reddit-social-autocomplete
+  ~7 red &middot; suppression ~2 separate team) is refreshed **MONTHLY** (slow-moving); the daily
+  job does NOT touch it.
 - **Removal-side only.** The panel covers the 5 removal AMs. Suppression / search-enhancement is
   a SEPARATE team (Caelyn, Pedro, Lauren full-time; Kim, Maria partial) that is NOT yet
   instrumented for load. A mirror board **`18443829600` "🔭 Suppression Eligibility & Load"** was
