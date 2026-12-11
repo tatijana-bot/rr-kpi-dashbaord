@@ -242,7 +242,7 @@
             <div class="ov-card" onclick="switchTab('capacity')">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;"><div style="font-size:12px; font-weight:700; color:#2dd4bf; text-transform:uppercase; letter-spacing:0.5px;">AM Capacity</div><div style="font-size:12px; color:#52525b;">Capacity &rarr;</div></div>
                 <div style="font-size:36px; font-weight:800; color:#fff; letter-spacing:-1px;">81%<span style="font-size:18px; color:#71717a;"> team load</span></div>
-                <div style="font-size:13px; color:#a1a1aa; margin-top:6px;">234 clients &middot; 5 AMs &middot; hire-by window late Jan&ndash;Feb</div>
+                <div style="font-size:13px; color:#a1a1aa; margin-top:6px;">234 clients &middot; 5 account managers &middot; may need to hire by Jan&ndash;Feb</div>
             </div>
 
         </div>
@@ -7635,52 +7635,56 @@
         <div class="header">
             <div>
                 <h1>AM Capacity &amp; Hiring</h1>
-                <div class="subtitle">Reputation Resolutions &mdash; Account Manager load, headroom &amp; hire-by forecast</div>
+                <div class="subtitle">How full each account manager is &mdash; and when we&rsquo;ll need to hire the next one</div>
             </div>
             <div class="date-badge">Load snapshot &middot; 2026-12-11</div>
+        </div>
+
+        <div class="card" style="border-color: rgba(45,212,191,0.25); background: rgba(45,212,191,0.03);">
+            <div style="font-size:14px; color:#e4e4e7; line-height:1.7;"><strong style="color:#2dd4bf;">What this page tells you.</strong> How busy each of our account managers is, whether we can take on more clients right now, and when we&rsquo;ll need to hire the next one. <strong style="color:#e4e4e7;">The one thing to understand:</strong> we measure how full someone is by how much work they carry <em>for the hours they actually work</em> &mdash; not just their number of clients. A part-timer fills up faster than a full-timer with the same client list, which is why the person with the most clients isn&rsquo;t always the busiest.</div>
         </div>
 
         <div class="kpi-row">
             <div class="kpi-card">
                 <div class="kpi-label">Active Clients</div>
                 <div class="kpi-value">234</div>
-                <div class="kpi-detail">across 5 AMs &middot; removal-side (open reviews)</div>
+                <div class="kpi-detail">clients our 5 account managers handle today</div>
             </div>
             <div class="kpi-card">
-                <div class="kpi-label">Team Utilization</div>
+                <div class="kpi-label">How Full The Team Is</div>
                 <div class="kpi-value">81%</div>
-                <div class="kpi-detail">load vs availability-weighted capacity</div>
+                <div class="kpi-detail">across all 5 account managers</div>
             </div>
             <div class="kpi-card">
-                <div class="kpi-label">Usable Headroom</div>
+                <div class="kpi-label">Room For More</div>
                 <div class="kpi-value">~51</div>
-                <div class="kpi-detail">more clients &middot; 428 load-equiv &middot; Rose &amp; Theresa</div>
+                <div class="kpi-detail">more clients we can take &mdash; mostly Rose &amp; Theresa</div>
             </div>
             <div class="kpi-card">
                 <div class="kpi-label">At / Near Capacity</div>
                 <div class="kpi-value">2 of 5</div>
-                <div class="kpi-detail">Narcisa maxed &middot; Alison effectively full</div>
+                <div class="kpi-detail">Narcisa is full &middot; Alison nearly full</div>
             </div>
             <div class="kpi-card">
                 <div class="kpi-label">Hire-By Window</div>
                 <div class="kpi-value" style="font-size:24px;">Late Jan&ndash;Feb</div>
-                <div class="kpi-detail">interview in January &middot; 3-month ramp</div>
+                <div class="kpi-detail">start interviewing in January</div>
             </div>
         </div>
 
         <!-- Per-AM load table -->
         <div class="card">
-            <div class="card-title"><span class="dot" style="background:#6366f1;"></span>Load by Account Manager (hours-weighted)</div>
+            <div class="card-title"><span class="dot" style="background:#6366f1;"></span>How Busy Each Account Manager Is</div>
             <table style="width:100%; border-collapse:collapse; font-size:13px; margin-top:8px;">
                 <thead>
                     <tr style="text-align:left; color:#71717a; font-size:11px; text-transform:uppercase; letter-spacing:0.5px;">
                         <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08);">Account Manager</th>
                         <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Hrs/wk</th>
                         <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Clients</th>
-                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Load</th>
-                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Load / hr</th>
-                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Headroom</th>
-                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Capacity</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">Workload</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center;">How busy</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Room for more</th>
+                        <th style="padding:10px 8px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:right;">Status</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -7692,12 +7696,12 @@
                     <tr><td style="padding:12px 8px; color:#fff; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">Team</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">138</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">234</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">1,966</td><td style="padding:12px 8px; text-align:center; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">14.3</td><td style="padding:12px 8px; text-align:right; color:#34d399; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">+428</td><td style="padding:12px 8px; text-align:right; color:#e4e4e7; font-weight:700; border-top:2px solid rgba(255,255,255,0.1);">81% used</td></tr>
                 </tbody>
             </table>
-            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:11px; color:#71717a;">Capacity ceiling = each AM&rsquo;s weekly hours &times; a target of ~17.5 load-equiv/hour (the &ldquo;full&rdquo; line inferred from the AM check-ins; pending confirmation from the assignment automation). Headroom is zeroed for AMs at/near their limit. <strong style="color:#a1a1aa;">Load/hr is the fair comparison</strong> &mdash; Alison carries 82 clients but is near full on 30 efficient hrs; Narcisa is maxed at just 29 clients on 15 hrs/wk. Usable headroom (~428 load-equiv &asymp; 51 clients) sits almost entirely with Theresa &amp; Rose &mdash; and only for platforms they&rsquo;re trained on. Source: AM Service Eligibility board (nightly).</div>
+            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:12px; color:#a1a1aa; line-height:1.7;"><strong style="color:#e4e4e7;">How to read this:</strong> look at the <strong style="color:#e4e4e7;">&ldquo;How busy&rdquo;</strong> column, not the client count &mdash; it&rsquo;s how much work each person carries for the hours they work. That&rsquo;s why Alison is fine with 82 clients (she works 30 focused hours) while Narcisa is full with just 29 (she works 15). <strong style="color:#e4e4e7;">&ldquo;Room for more&rdquo;</strong> is roughly how many more clients each person can take: <span style="color:#34d399;">green = room to take more</span>, <span style="color:#fbbf24;">amber = basically full</span>, <span style="color:#f43f5e;">red = no room left</span>. Almost all the spare room is with Theresa and Rose right now. (The exact point where someone counts as &ldquo;full&rdquo; is still an estimate we&rsquo;re confirming.)</div>
         </div>
 
         <!-- Signings forecast -->
         <div class="card">
-            <div class="card-title"><span class="dot" style="background:#818cf8;"></span>Removal Signings &mdash; Actual &amp; Forecast (deals/month)</div>
+            <div class="card-title"><span class="dot" style="background:#818cf8;"></span>New Clients Signed Each Month (with 3-month forecast)</div>
             <div style="display:flex; align-items:flex-end; gap:12px; height:200px; border-bottom:2px solid rgba(255,255,255,0.1); padding:0 4px;">
                 <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="August 2026: 40 removal-side signings (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">40</div><div style="width:60%; height:80px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
                 <div style="flex:1; display:flex; flex-direction:column; align-items:center; justify-content:flex-end;" title="September 2026: 50 (actual)"><div style="font-size:12px;font-weight:700;color:#818cf8;margin-bottom:6px;">50</div><div style="width:60%; height:100px; background:linear-gradient(180deg,#818cf8,#6366f1); border-radius:6px 6px 0 0;"></div></div>
@@ -7716,21 +7720,21 @@
                 <div style="flex:1; text-align:center; font-size:11px; color:#a5b4fc;">Jan<br><span style="color:#52525b;">fcst</span></div>
                 <div style="flex:1; text-align:center; font-size:11px; color:#a5b4fc;">Feb<br><span style="color:#52525b;">fcst</span></div>
             </div>
-            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:11px; color:#71717a;">Removal-side signings (Review Removal + Content Removal) off a summer trough, trending ~+7/month. Forecast continues the Aug&ndash;Nov recovery trend, holiday-adjusted. Jan runs ~20% heavier than today, Feb ~30%. This is the inflow that fills AM plates; at ~8.4 load-equiv per new client it consumes the ~428 headroom over roughly 6&ndash;9 weeks. Source: HubSpot closed-won by close date.</div>
+            <div style="margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.04); font-size:12px; color:#a1a1aa; line-height:1.7;">These are the new clients we signed each month that create work for account managers. After a slow summer, it&rsquo;s been growing by about 7 more clients every month. The lighter bars are our best estimate for the next three months. <strong style="color:#e4e4e7;">The more we sign, the faster everyone fills up</strong> &mdash; which is what decides when we need to hire.</div>
         </div>
 
         <!-- Action -->
         <div class="card">
             <div class="card-title"><span class="dot" style="background:#10b981;"></span>What this means</div>
             <ul style="list-style:none; display:flex; flex-direction:column; gap:10px;">
-                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#10b981;">+</span><strong style="color:#e4e4e7;">Capacity to assign today &mdash; yes, but thin and lopsided.</strong> ~51 clients of headroom, almost all with Theresa &amp; Rose. Alison is near full and Narcisa is maxed, so route new agreements to Theresa/Rose first &mdash; and only where their Services Trained match the platform.</li>
-                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#818cf8;">&rarr;</span><strong style="color:#e4e4e7;">Hire-by: interview in January.</strong> The signings forecast and Maria&rsquo;s capacity analysis independently land on <strong style="color:#e4e4e7;">mid-January to early February</strong> for saturation. With a ~3-month hire-to-ready ramp, the decision clock is already running.</li>
-                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#fbbf24;">!</span><strong style="color:#e4e4e7;">Two things sharpen this to a hard date.</strong> The &ldquo;full&rdquo; threshold (~17.5 load/hr here) is a working assumption pending the assignment automation&rsquo;s real cutoff; and AM load is now snapshotted daily, so within a few weeks the net load-growth rate is measured, not forecast.</li>
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#10b981;">+</span><strong style="color:#e4e4e7;">Can we take on new clients right now? Yes &mdash; but only Theresa and Rose have real room.</strong> Between them they can take about 50 more clients. Alison is nearly full and Narcisa has no room left, so give new clients to Theresa or Rose first &mdash; as long as they&rsquo;re trained on the kind of work that client needs.</li>
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#818cf8;">&rarr;</span><strong style="color:#e4e4e7;">Do we need to hire? Start interviewing in January.</strong> At the rate we&rsquo;re signing new clients, the whole team will be full by <strong style="color:#e4e4e7;">late January or February</strong>. It takes about 3 months to train a new account manager to handle clients on their own, so we need to start looking now &mdash; not once everyone is already overloaded.</li>
+                <li style="font-size:13px; color:#a1a1aa; padding-left:16px; position:relative;"><span style="position:absolute;left:0;color:#fbbf24;">!</span><strong style="color:#e4e4e7;">How solid is this? Good &mdash; and getting better.</strong> The exact point where someone counts as &ldquo;full&rdquo; is still an estimate we&rsquo;re confirming. And we just started saving these numbers every day, so in a few weeks we&rsquo;ll be able to show precisely how fast the team is filling up instead of estimating it.</li>
             </ul>
         </div>
 
         <div class="footer">
-            Load by AM from monday &ldquo;AM Service Eligibility&rdquo; board (18431331574 &middot; refreshed nightly) &middot; signings from HubSpot closed-won (removal core services) &middot; capacity ceiling assumption ~17.5 load-equiv/hr (pending automation confirm) &middot; daily load history in am-load-history.csv &middot; snapshot 2026-12-11
+            Account-manager workload from the monday &ldquo;AM Service Eligibility&rdquo; board (updated automatically each night) &middot; new-client counts from HubSpot &middot; the point where someone counts as &ldquo;full&rdquo; is an estimate we&rsquo;re still confirming &middot; snapshot 2026-12-11
         </div>
     </div>
 
