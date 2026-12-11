@@ -172,6 +172,15 @@ leadership capacity/hiring question (Maria + Hector action item, 12/7 call).
   (snapshot_date, am, weekly_hours, active_clients, open_reviews, load_score, capacity_status).
   Once a few weeks accrue, measure the **net** load-growth rate from this file instead of
   forecasting it — that turns the hire-by window into a hard date.
+- **Removal-side only.** The panel covers the 5 removal AMs. Suppression / search-enhancement is
+  a SEPARATE team (Caelyn, Pedro, Lauren full-time; Kim, Maria partial) that is NOT yet
+  instrumented for load. A mirror board **`18443829600` "🔭 Suppression Eligibility & Load"** was
+  created (same columns: 👤 AM, ⏱️ Weekly hours, 📈 Active clients, ⚖️ Load score, 🙋 Capacity,
+  ⏸️ Paused, 🎯 Services Trained, 🗓️ Load updated) with the 5 people pre-seeded, but it is EMPTY
+  (no hours/load yet) — Maria/Kim must populate hours + set load weights before it is usable. Do
+  NOT read it into the dashboard or compute suppression capacity until it's populated (it would
+  produce garbage). The existing suppression boards (Suppression Projects 7989521358 is stale;
+  Autocomplete Services Hub 18414427420 is empty) are not reliable load sources.
 
 ## Scheduled refreshes (live on the account, not in git)
 Two scheduled tasks keep the board current; they are stored server-side (not repo files):
