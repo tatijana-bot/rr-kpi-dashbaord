@@ -8353,8 +8353,13 @@ function switchTab(id) {
     var views = ['funnel','delivery','recurring','retention','collections','pipeline','margins','acquisition','capacity'];
     if (views.indexOf(id) >= 0) { if (vsel) { vsel.value = id; vsel.classList.add('active'); } }
     else { if (vsel) { vsel.selectedIndex = 0; vsel.classList.remove('active'); } }
+    if (el) { try { history.replaceState(null, '', '#' + id); } catch (e) { location.hash = id; } }
     window.scrollTo({ top: 0, behavior: 'smooth' });
 }
+window.addEventListener('DOMContentLoaded', function() {
+    var h = (location.hash || '').replace('#', '');
+    if (h && document.getElementById('tab-' + h)) switchTab(h);
+});
 </script>
 </body>
 </html>
